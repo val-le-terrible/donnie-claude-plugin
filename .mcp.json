@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "donnie": {
+      "type": "http",
+      "url": "https://getdonnie.com/api/mcp/claude"
+    }
+  }
+}
