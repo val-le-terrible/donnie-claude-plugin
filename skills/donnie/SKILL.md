@@ -1,6 +1,6 @@
 ---
 name: donnie
-description: Use this skill when the user asks about their money with Donnie: their financial plan, budget, savings, debts, investments, net worth, Donnie score, or which funds did better than a fund or ETF. It explains which Donnie tools to call and how changes to the account work.
+description: "Use this skill when the user asks about their money with Donnie: their financial plan, budget, savings, debts, investments, net worth, Donnie score, or which funds did better than a fund or ETF. It explains which Donnie tools to call and how changes to the account work."
 ---
 Use Donnie's tools for live data. Do not answer from memory.
 

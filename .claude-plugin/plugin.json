@@ -4,5 +4,6 @@
   "version": "1.0.0",
   "description": "AI financial planner. Look up public fund data, or connect your Donnie account to read and update your budget, savings, debts, investments and plan.",
   "author": { "name": "AUCTOR INC.", "url": "https://getdonnie.com" },
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://getdonnie.com/en/privacy"
 }
